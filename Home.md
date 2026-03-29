@@ -14,7 +14,7 @@ Small, frequent words influence models:
 
 ## 🎯 How Semantics Shape Machine Understanding
 
-Frequency matters:
+### Frequency matters:
 When terms like “inclusive,” “diversity,” “equity,” “safe‑space,” “ally,” “underserved,” or “marginalized” appear more often in training data, models learn to infer “fit” from their presence, not from job‑relevant skills.
 
 ### Contextual nuance:
@@ -46,25 +46,22 @@ If candidates frequently optimize answers to sound “inclusive,” “community
 
 Once such patterns are learned, the model may systematically down‑rank candidates who answer honestly, traditionally, or religiously‑rootedly, even if those candidates are more technically qualified.
 
-## ### 🎯 Candidates “Tricking” the System
+### 🎯 Candidates “Tricking” the System
 
 Some candidates may strategically adapt their language because they infer that:
 
-### Employers expect:
+### The Candidate assumes employers expect:
 
-* “inclusive,” “safe‑space,” “ally,” “underserved,” “community‑driven,” “impact‑driven,” “values‑aligned” phrasing.
-
-* So they inflates their answers with those terms, even if:
-
-* Their actual beliefs are neutral, traditional, or religious‑moral‑based.
+“inclusive,” “safe‑space,” “ally,” “underserved,” “community‑driven,” “impact‑driven,” “values‑aligned” phrasing.
+So the candidate inflates their answers with those terms, even if:
+Their actual beliefs are neutral, traditional, or religious‑moral‑based.
 
 This creates:
 
-### Strategic misrepresentation in the training data.
+* Strategic misrepresentation in the training data.
+* Distorted signal for the model: it learns that “candidate success” correlates with DEI‑style language, not with technical merit.
 
-### Distorted signal for the model: it learns that “candidate success” correlates with DEI‑style language, not with technical merit.
-
-### From a computational‑linguistics viewpoint, this is a form of _stylometric inflation_: candidates adjust their style to match automatically inferred employer preferences, which the model then reinforces.
+From a **computational‑linguistics viewpoint**, this is a form of _stylometric inflation_: candidates adjust their style to match automatically inferred employer preferences, which the model then reinforces.
 
 
 # 🎯 Economic‑Value Proposition for Employers
@@ -83,8 +80,9 @@ Improve fairness‑audit capability:
 
 Test whether hiring models are biased due to language‑style patterns, not job‑relevant skills.
 
-This is not about ideology; it is about signal‑quality in NLP.
-By studying how semantics, frequency, and framing shape model decisions, employers can improve accuracy, reduce bias leakage, and increase economic‑efficiency in hiring‑automation.
+
+By studying how semantics, frequency, and framing shape model decisions, employers can improve accuracy, reduce bias leakage, and increase economic‑efficiency in hiring‑automation. This is not about ideology; it is about signal‑quality in NLP.
+
 
 ### 🎯 Author Profile (NLP / Computational Linguistics Authority)
 
